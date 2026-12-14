@@ -1,0 +1,21 @@
+# Sistema
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+~$*
+
+# Dependencias y builds (evita recorrer subcarpetas pesadas en raíz)
+node_modules/
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+*.tsbuildinfo
+.prototype-state.json
+**/.prototype-state.json
+
+# Secretos y archivos locales
+.env
+.env.*
+*.local
